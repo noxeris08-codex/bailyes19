@@ -30,13 +30,13 @@ npm install @noxeris/baileys
 
 Directly from GitHub:
 ```bash
-npm install github:noxeris08-codex/Noxeris-Baileys
+npm install github:noxeris08-codex/bailyes19
 ```
 
 Or add it to your `package.json` manually:
 ```json
 "dependencies": {
-  "@noxeris/baileys": "github:noxeris08-codex/Noxeris-Baileys"
+  "@noxeris/baileys": "github:noxeris08-codex/bailyes19"
 }
 ```
 
@@ -45,7 +45,7 @@ Already have a bot built on the original `@whiskeysockets/baileys` and don't wan
 name points to this fork:
 ```json
 "dependencies": {
-  "@whiskeysockets/baileys": "github:noxeris08-codex/Noxeris-Baileys"
+  "@whiskeysockets/baileys": "github:noxeris08-codex/bailyes19"
 }
 ```
 With this alias, keep using `require('@whiskeysockets/baileys')` in your code as-is — npm will
@@ -53,7 +53,7 @@ resolve it to this fork under the hood.
 
 You can also pin to a specific branch or commit:
 ```bash
-npm install github:noxeris08-codex/Noxeris-Baileys#main
+npm install github:noxeris08-codex/bailyes19#main
 ```## Import
 
 ESM (works on every supported Node.js version):
